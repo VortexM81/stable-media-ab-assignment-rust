@@ -1,0 +1,8 @@
+[package]
+name = "media-ab-assignment"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "media-ab-service"
+path = "src/media_ab_service.rs"
